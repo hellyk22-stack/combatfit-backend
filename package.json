@@ -1,0 +1,33 @@
+{
+  "name": "combatfit-backend",
+  "version": "1.0.0",
+  "description": "Backend API for CombatFit – a combat sports training &amp; nutrition platform",
+  "main": "index.js",
+  "scripts": {
+  "dev": "nodemon src/server.ts"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hellyk22-stack/combatfit-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/hellyk22-stack/combatfit-backend/issues"
+  },
+  "homepage": "https://github.com/hellyk22-stack/combatfit-backend#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.1.0",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
